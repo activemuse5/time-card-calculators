@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZJWC6DHDZ5');
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar">
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.png" />
+<title>Time Card Calculator — Work Hours, Overtime &amp; PTO Accrual (Free)</title>
+<meta name="description" content="Free time card and work hours calculators: weekly time card with overtime, hours between times, overtime pay, decimal hours converter, time clock rounding and PTO accrual." />
+<link rel="canonical" href="https://activemuse5.github.io/time-card-calculators/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Time Card Calculator — Work Hours, Overtime &amp; PTO Accrual (Free)" />
+<meta property="og:description" content="Free time card calculator: weekly hours and gross pay, overtime, decimal hours, clock rounding and PTO accrual." />
+<meta property="og:url" content="https://activemuse5.github.io/time-card-calculators/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Time Card Calculator — Work Hours, Overtime &amp; PTO Accrual (Free)" />
+<meta name="twitter:description" content="Free time card calculator: weekly hours and gross pay, overtime, decimal hours, clock rounding and PTO accrual." />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Time Card & Work Hours Calculators",
+      "url": "https://activemuse5.github.io/time-card-calculators/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free time card and work hours calculators: weekly time card with overtime, hours between times, overtime pay, decimal hours converter, time clock rounding and PTO accrual."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I calculate hours on a time card?", "acceptedAnswer": { "@type": "Answer", "text": "For each day, subtract the start time from the end time, then subtract any unpaid break. Convert minutes to decimal hours by dividing by 60. Example: 9:00 to 17:30 is 8.5 hours; minus a 30-minute unpaid break (0.5 hours) gives 8.00 paid hours. Add the days together for the week — five 8-hour days plus a 4-hour Saturday is 44.00 hours. Tool 1 does this for a full week." } },
+        { "@type": "Question", "name": "How is overtime pay calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Under the federal Fair Labor Standards Act (FLSA), non-exempt employees must be paid at least 1.5 times their regular rate for hours worked over 40 in a workweek. Example: at $22 an hour for 48 hours, regular pay is 40 × $22 = $880.00, the overtime rate is $33.00, overtime pay is 8 × $33.00 = $264.00, and gross pay is $1,144.00. Some states also require daily overtime, so check your state rules. Tool 3 works it out for your figures." } },
+        { "@type": "Question", "name": "How many decimal hours is 7 hours 45 minutes?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the minutes by 60: 45 ÷ 60 = 0.75, so 7 hours 45 minutes is 7.75 decimal hours. Going the other way, multiply the decimal part by 60: 0.75 × 60 = 45 minutes. Tool 4 converts in both directions." } },
+        { "@type": "Question", "name": "What is the 7-minute rounding rule for time clocks?", "acceptedAnswer": { "@type": "Answer", "text": "The U.S. Department of Labor regulation 29 CFR 785.48 allows employers to round employee start and stop times to the nearest 5 minutes, tenth of an hour (6 minutes) or quarter hour (15 minutes), as long as the rounding is neutral over time. With quarter-hour rounding, minutes 0–7 round down to the hour, 8–22 to :15, 23–37 to :30, 38–52 to :45 and 53–59 up to the next hour. Tool 5 shows the effect on a pair of punches." } },
+        { "@type": "Question", "name": "How do overnight shifts work in these calculators?", "acceptedAnswer": { "@type": "Answer", "text": "If the end time is the same as or earlier than the start time, the shift is treated as crossing midnight and 24 hours is added to the end. Example: 22:00 to 06:30 is an 8.50-hour span; minus a 45-minute unpaid break, paid time is 7.75 hours (7h 45m). Tools 1 and 2 both handle overnight shifts this way." } },
+        { "@type": "Question", "name": "Should meal breaks be deducted from hours worked?", "acceptedAnswer": { "@type": "Answer", "text": "Generally, a bona fide meal period — typically 30 minutes or more where the employee is completely relieved of duty — is not paid work time under the FLSA, while short rest breaks of about 5 to 20 minutes usually are paid. State rules and company policy can differ. Enter only the unpaid break minutes in these calculators; leave paid breaks at zero." } },
+        { "@type": "Question", "name": "How does PTO accrual per hour worked work?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the annual PTO hours by the annual hours worked to get an accrual rate per hour. Example: 120 hours of PTO over 2,080 hours (40 hours × 52 weeks) is 0.0577 hours of PTO per hour worked. Over 26 pay periods that is 4.62 hours per period, and 120 hours equals 15.0 eight-hour days. Tool 6 calculates your rate." } },
+        { "@type": "Question", "name": "Are these time card figures exact payroll advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators are estimates for information only, based on the times, rates and thresholds you enter. They do not apply state daily-overtime rules, shift differentials, taxes or deductions, and they are not payroll or legal advice. For pay decisions, check your employer's policy and your state labor rules." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#4338ca; --accent-dark:#3730a3;
+    --tint:#eef2ff; --tint-line:#c7d2fe; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool.wide{grid-column:1 / -1}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .fields.three{grid-template-columns:1fr 1fr 1fr}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .days{margin-bottom:14px}
+  .dayrow{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 76px;gap:8px;align-items:end;margin-bottom:8px}
+  .dayrow .field{min-width:0}
+  .dayrow .field input{min-width:0;padding:9px 6px}
+  .dayrow .field label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .dayrow .dname{font-weight:800;font-size:.95rem;padding-bottom:10px}
+  .dayrow .dhours{font-weight:800;color:var(--accent-dark);text-align:right;padding-bottom:10px;white-space:nowrap}
+  .dayhead{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 76px;gap:8px;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .dayhead span:last-child{text-align:right}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+  .trust p:last-child{margin-bottom:0}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    .tool.wide{grid-column:auto}
+    .stats.four{grid-template-columns:1fr 1fr}
+    .fields.three{grid-template-columns:1fr}
+    .dayrow,.dayhead{grid-template-columns:34px minmax(0,1fr) minmax(0,1fr) 52px 46px;gap:5px}
+    .dayrow .field input{padding:9px 3px;font-size:.92rem}
+    .tool{padding:16px}
+    table.ref{font-size:.8rem}
+    table.ref th,table.ref td{padding:7px 6px}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      Time Card Calculators
+    </a>
+    <a class="nl" href="#tools">Calculators</a>
+    <a class="nl" href="#guides">Guides</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="nl" href="#about">About</a>
+  </div>
+</nav>
+<div class="wrap" id="top">
+  <header class="hero">
+    <h1>Time Card Calculator — Work Hours, Overtime &amp; PTO Accrual (Free)</h1>
+    <p>Six free time card and work hours calculators: a weekly time card calculator that totals hours and gross pay with overtime, an hours-between-times calculator for single shifts (including overnight), an overtime pay calculator, a decimal hours converter, a time clock rounding calculator, and a PTO accrual calculator. Everything runs in your browser — enter your punches and the numbers update as you type.</p>
+    <div class="chips" aria-label="Rules used by the calculators">
+      <span class="chip">Federal overtime: over <b>40 hrs/week at 1.5×</b> (FLSA)</span>
+      <span class="chip">Decimal hours = <b>minutes ÷ 60</b></span>
+      <span class="chip">Clock rounding: <b>29 CFR 785.48</b></span>
+      <span class="chip">Free · No sign-up · Runs in your browser</span>
+    </div>
+    <p class="start">Start here: <a href="#tool-timecard">Tool 1 — Weekly Time Card Calculator</a> — enter each day's start, finish and unpaid break to get total hours, overtime and gross pay.</p>
+    <p>Time-card maths trips people up in three places. First, minutes are not hundredths: 45 minutes is 0.75 of an hour, not 0.45, so every duration must be converted by dividing minutes by 60 before it is multiplied by a pay rate. Second, overtime under federal law is weekly, not daily — it starts after 40 hours in the workweek for non-exempt employees, although some states add daily rules on top. Third, many employers round punches to the nearest quarter hour under the Department of Labor's rounding rule, which can quietly add or remove minutes from a shift. The six tools below handle each of these, and every tool shows its formula. Results are estimates for information only — not payroll or legal advice.</p>
+  </header>
+
+  <section id="tools">
+    <h2 class="sec">The six time card &amp; work hours calculators</h2>
+    <p class="secsub">All six run entirely in your browser and recalculate as you type. Defaults are worked examples — replace them with your own times and rates. Leave a day's times blank for a day off.</p>
+    <div class="grid">
+
+    <article class="tool wide" id="tool-timecard">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+      <div><h3>1. Weekly Time Card Calculator</h3><p>Seven days of punches → total hours, overtime hours and gross pay.</p></div></div>
+      <div class="days">
+        <div class="dayhead" aria-hidden="true"><span>Day</span><span>Time in</span><span>Time out</span><span>Break (min)</span><span>Paid hrs</span></div>
+        <div class="dayrow"><span class="dname">Mon</span>
+          <div class="field"><label for="t1-mon-in">Monday time in</label><input id="t1-mon-in" type="time" value="09:00"></div>
+          <div class="field"><label for="t1-mon-out">Monday time out</label><input id="t1-mon-out" type="time" value="17:30"></div>
+          <div class="field"><label for="t1-mon-break">Monday break minutes</label><input id="t1-mon-break" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+          <span class="dhours" id="t1-mon-hours">8.00</span></div>
+        <div class="dayrow"><span class="dname">Tue</span>
+          <div class="field"><label for="t1-tue-in">Tuesday time in</label><input id="t1-tue-in" type="time" value="09:00"></div>
+          <div class="field"><label for="t1-tue-out">Tuesday time out</label><input id="t1-tue-out" type="time" value="17:30"></div>
+          <div class="field"><label for="t1-tue-break">Tuesday break minutes</label><input id="t1-tue-break" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+          <span class="dhours" id="t1-tue-hours">8.00</span></div>
+        <div class="dayrow"><span class="dname">Wed</span>
+          <div class="field"><label for="t1-wed-in">Wednesday time in</label><input id="t1-wed-in" type="time" value="09:00"></div>
+          <div class="field"><label for="t1-wed-out">Wednesday time out</label><input id="t1-wed-out" type="time" value="17:30"></div>
+          <div class="field"><label for="t1-wed-break">Wednesday break minutes</label><input id="t1-wed-break" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+          <span class="dhours" id="t1-wed-hours">8.00</span></div>
+        <div class="dayrow"><span class="dname">Thu</span>
+          <div class="field"><label for="t1-thu-in">Thursday time in</label><input id="t1-thu-in" type="time" value="09:00"></div>
+          <div class="field"><label for="t1-thu-out">Thursday time out</label><input id="t1-thu-out" type="time" value="17:30"></div>
+          <div class="field"><label for="t1-thu-break">Thursday break minutes</label><input id="t1-thu-break" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+          <span class="dhours" id="t1-thu-hours">8.00</span></div>
+        <div class="dayrow"><span class="dname">Fri</span>
+          <div class="field"><label for="t1-fri-in">Friday time in</label><input id="t1-fri-in" type="time" value="09:00"></div>
+          <div class="field"><label for="t1-fri-out">Friday time out</label><input id="t1-fri-out" type="time" value="17:30"></div>
+          <div class="field"><label for="t1-fri-break">Friday break minutes</label><input id="t1-fri-break" type="number" inputmode="decimal" min="0" step="any" value="30"></div>
+          <span class="dhours" id="t1-fri-hours">8.00</span></div>
+        <div class="dayrow"><span class="dname">Sat</span>
+          <div class="field"><label for="t1-sat-in">Saturday time in</label><input id="t1-sat-in" type="time" value="09:00"></div>
+          <div class="field"><label for="t1-sat-out">Saturday time out</label><input id="t1-sat-out" type="time" value="13:00"></div>
+          <div class="field"><label for="t1-sat-break">Saturday break minutes</label><input id="t1-sat-break" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
+          <span class="dhours" id="t1-sat-hours">4.00</span></div>
+        <div class="dayrow"><span class="dname">Sun</span>
+          <div class="field"><label for="t1-sun-in">Sunday time in</label><input id="t1-sun-in" type="time" value=""></div>
+          <div class="field"><label for="t1-sun-out">Sunday time out</label><input id="t1-sun-out" type="time" value=""></div>
+          <div class="field"><label for="t1-sun-break">Sunday break minutes</label><input id="t1-sun-break" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
+          <span class="dhours" id="t1-sun-hours">0.00</span></div>
+      </div>
+      <div class="fields three">
+        <div class="field"><label for="t1-rate">Hourly rate ($)</label><input id="t1-rate" type="number" inputmode="decimal" min="0" step="any" value="20"></div>
+        <div class="field"><label for="t1-threshold">Overtime after (hrs/week)</label><input id="t1-threshold" type="number" inputmode="decimal" min="0" step="any" value="40"></div>
+        <div class="field"><label for="t1-multiplier">Overtime multiplier (×)</label><input id="t1-multiplier" type="number" inputmode="decimal" min="0" step="any" value="1.5"></div>
+      </div>
+      <div class="result"><div class="big-label">Gross pay for the week</div><div class="big" id="t1-gross">$920.00</div>
+      <div class="stats four">
+        <div class="stat"><div class="v" id="t1-total">44.00</div><div class="k">Total paid hours</div></div>
+        <div class="stat"><div class="v" id="t1-regular">40.00</div><div class="k">Regular hours</div></div>
+        <div class="stat"><div class="v" id="t1-overtime">4.00</div><div class="k">Overtime hours</div></div>
+        <div class="stat"><div class="v" id="t1-otrate">$30.00</div><div class="k">Overtime rate</div></div>
+      </div></div>
+      <p class="formula">Per day: <code>paid = (out − in) − break</code>, adding 24 hours when the shift crosses midnight; blank times count as a day off. Pay: <code>gross = regular × rate + overtime × rate × multiplier</code>. Default week: five 8.00-hour days plus 4.00 Saturday hours = 44.00 hours, so 40.00 regular + 4.00 overtime at $20 → $920.00.</p>
+    </article>
+
+    <article class="tool" id="tool-between">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <div><h3>2. Hours Between Times Calculator</h3><p>One shift's paid hours, overnight shifts included.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t2-start">Start time</label><input id="t2-start" type="time" value="22:00"></div>
+        <div class="field"><label for="t2-end">End time</label><input id="t2-end" type="time" value="06:30"></div>
+        <div class="field full"><label for="t2-break">Unpaid break (minutes)</label><input id="t2-break" type="number" inputmode="decimal" min="0" step="any" value="45"></div>
+      </div>
+      <div class="result"><div class="big-label">Paid hours</div><div class="big" id="t2-paid">7.75 <small>hours</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t2-paidhm">7h 45m</div><div class="k">Paid time (h:mm)</div></div>
+        <div class="stat"><div class="v" id="t2-span">8.50h</div><div class="k">Gross span before break</div></div>
+        <div class="stat"><div class="v" id="t2-spanhm">8h 30m</div><div class="k">Gross span (h:mm)</div></div>
+        <div class="stat"><div class="v" id="t2-breakh">0.75h</div><div class="k">Break deducted</div></div>
+      </div></div>
+      <p class="formula">Formula: <code>paid = (end − start) − break ÷ 60</code>. If the end is at or before the start, 24 hours is added (overnight shift): 22:00 → 06:30 spans 8.50 hours, minus 0.75 for the break = <b>7.75 paid hours</b>.</p>
+    </article>
+
+    <article class="tool" id="tool-overtime">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M10 19V5M16 19v-8M22 19H2"/></svg></div>
+      <div><h3>3. Overtime Pay Calculator</h3><p>Regular pay, overtime rate and gross from total hours.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t3-rate">Hourly rate ($)</label><input id="t3-rate" type="number" inputmode="decimal" min="0" step="any" value="22"></div>
+        <div class="field"><label for="t3-hours">Total hours worked</label><input id="t3-hours" type="number" inputmode="decimal" min="0" step="any" value="48"></div>
+        <div class="field"><label for="t3-threshold">Overtime after (hours)</label><input id="t3-threshold" type="number" inputmode="decimal" min="0" step="any" value="40"></div>
+        <div class="field"><label for="t3-multiplier">Overtime multiplier (×)</label><input id="t3-multiplier" type="number" inputmode="decimal" min="0" step="any" value="1.5"></div>
+      </div>
+      <div class="result"><div class="big-label">Gross pay</div><div class="big" id="t3-gross">$1,144.00</div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t3-regpay">$880.00</div><div class="k" id="t3-regpay-k">Regular pay (40.00 hrs)</div></div>
+        <div class="stat"><div class="v" id="t3-otrate">$33.00</div><div class="k">Overtime rate</div></div>
+        <div class="stat"><div class="v" id="t3-otpay">$264.00</div><div class="k" id="t3-otpay-k">Overtime pay (8.00 hrs)</div></div>
+        <div class="stat"><div class="v" id="t3-premium">$88.00</div><div class="k">Overtime premium (extra 0.5×)</div></div>
+      </div></div>
+      <p class="formula">Formula: <code>gross = min(hours, threshold) × rate + max(0, hours − threshold) × rate × multiplier</code>. Default: 40 × $22 = $880.00 plus 8 × $33.00 = $264.00 → <b>$1,144.00</b>. Federal FLSA overtime is 1.5× after 40 hours in a workweek; some states add daily overtime.</p>
+    </article>
+
+    <article class="tool" id="tool-decimal">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round"><path d="M5 19L19 5"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></div>
+      <div><h3>4. Decimal Hours Converter</h3><p>Hours + minutes ↔ decimal hours, both directions live.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t4-hours">Hours</label><input id="t4-hours" type="number" inputmode="decimal" min="0" step="any" value="7"></div>
+        <div class="field"><label for="t4-minutes">Minutes</label><input id="t4-minutes" type="number" inputmode="decimal" min="0" step="any" value="45"></div>
+        <div class="field full"><label for="t4-decimal">Decimal hours</label><input id="t4-decimal" type="number" inputmode="decimal" min="0" step="any" value="7.75"></div>
+      </div>
+      <div class="result"><div class="big-label">Decimal hours</div><div class="big" id="t4-result">7.75 <small>hours</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t4-hm">7h 45m</div><div class="k">As hours and minutes</div></div>
+        <div class="stat"><div class="v" id="t4-totalmin">465 min</div><div class="k">Total minutes</div></div>
+      </div></div>
+      <p class="formula">Formulas: <code>decimal = hours + minutes ÷ 60</code> and <code>minutes = decimal part × 60</code>. 45 minutes is 0.75 of an hour — so 7h 45m = <b>7.75</b>, never 7.45. Edit either side and the other updates.</p>
+    </article>
+
+    <article class="tool" id="tool-rounding">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+      <div><h3>5. Time Clock Rounding Calculator</h3><p>What nearest-increment rounding does to a pair of punches.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t5-in">Punch in</label><input id="t5-in" type="time" value="08:08"></div>
+        <div class="field"><label for="t5-out">Punch out</label><input id="t5-out" type="time" value="17:07"></div>
+        <div class="field full"><label for="t5-increment">Rounding increment</label><select id="t5-increment">
+          <option value="15" selected>15 minutes (quarter hour)</option>
+          <option value="6">6 minutes (tenth of an hour)</option>
+          <option value="5">5 minutes</option>
+        </select></div>
+      </div>
+      <div class="result"><div class="big-label">Paid hours after rounding</div><div class="big" id="t5-paid">8.75 <small>hours</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t5-rin">08:15</div><div class="k">Rounded punch in</div></div>
+        <div class="stat"><div class="v" id="t5-rout">17:00</div><div class="k">Rounded punch out</div></div>
+        <div class="stat"><div class="v" id="t5-actual">8.98h</div><div class="k">Actual time (8h 59m)</div></div>
+        <div class="stat"><div class="v" id="t5-diff">−0.23h (−14 min)</div><div class="k">Rounding difference</div></div>
+      </div></div>
+      <p class="formula">Each punch is rounded to the <b>nearest</b> increment (29 CFR 785.48 permits 5-minute, 6-minute and 15-minute rounding when it is neutral over time). Default: 08:08 → 08:15 and 17:07 → 17:00, so paid time is 8.75 hours against 8.98 actual — a difference of −14 minutes on this shift.</p>
+    </article>
+
+    <article class="tool" id="tool-pto">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4338ca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3.5-8-6.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3.5c0 3.9-4 7-8 10.5z"/></svg></div>
+      <div><h3>6. PTO Accrual Calculator</h3><p>Accrual rate per hour and per pay period from annual PTO.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t6-annual">Annual PTO (hours)</label><input id="t6-annual" type="number" inputmode="decimal" min="0" step="any" value="120"></div>
+        <div class="field"><label for="t6-week">Hours worked per week</label><input id="t6-week" type="number" inputmode="decimal" min="0" step="any" value="40"></div>
+        <div class="field"><label for="t6-periods">Pay periods per year</label><input id="t6-periods" type="number" inputmode="decimal" min="0" step="any" value="26"></div>
+        <div class="field"><label for="t6-worked">Hours worked this period</label><input id="t6-worked" type="number" inputmode="decimal" min="0" step="any" value="80"></div>
+      </div>
+      <div class="result"><div class="big-label">PTO earned per pay period</div><div class="big" id="t6-perperiod">4.62 <small>hours</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t6-rate">0.0577/hr</div><div class="k">Accrual rate per hour worked</div></div>
+        <div class="stat"><div class="v" id="t6-days">15.0 days</div><div class="k">Annual PTO in 8-hour days</div></div>
+        <div class="stat"><div class="v" id="t6-earned">4.62h</div><div class="k">Earned this period</div></div>
+        <div class="stat"><div class="v" id="t6-annualhours">2,080</div><div class="k">Annual hours worked</div></div>
+      </div></div>
+      <p class="formula">Formulas: <code>rate = annual PTO ÷ (hours/week × 52)</code>, <code>per period = annual PTO ÷ pay periods</code>. Default: 120 ÷ 2,080 = 0.0577 per hour; 120 ÷ 26 = <b>4.62 hours</b> per period; 120 hours = 15.0 eight-hour days.</p>
+    </article>
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 class="sec">Time card guides</h2>
+    <p class="secsub">Three worked examples behind the calculators — every number below is recomputed from the same formulas the tools use.</p>
+
+    <article class="guide">
+      <h3>Guide 1 — How to calculate time-card hours, step by step</h3>
+      <p><b>Step 1: work out each day's span.</b> Subtract the start time from the finish time. 9:00 to 17:30 is 8 hours 30 minutes. If a shift crosses midnight — say 22:00 to 06:30 — count through midnight: 2 hours to midnight plus 6 hours 30 minutes after it is an 8-hour-30-minute span. <b>Step 2: subtract unpaid breaks.</b> A 30-minute unpaid meal break brings the 9:00–17:30 day down to exactly 8 hours; the overnight shift with a 45-minute break comes to 7 hours 45 minutes. Paid short rest breaks are not subtracted. <b>Step 3: convert to decimal hours.</b> Divide leftover minutes by 60 — 45 minutes is 0.75, so the overnight shift is 7.75 decimal hours, which is the form payroll needs before multiplying by a rate. <b>Step 4: add the week and split overtime.</b> Five 8.00-hour days plus a 4.00-hour Saturday total 44.00 hours. The first 40 are regular hours and the remaining 4.00 are overtime. <b>Step 5: apply the rates.</b> At $20 an hour with time-and-a-half overtime, gross pay is 40 × $20 + 4 × $30 = $800 + $120 = $920.00, before taxes and deductions.</p>
+      <p class="worked"><b>Worked example:</b> Mon–Fri 09:00–17:30 with a 30-minute break (8.00h × 5) + Sat 09:00–13:00 (4.00h) = 44.00 hours = 40.00 regular + 4.00 overtime; at $20/hour and 1.5× overtime, gross pay = <b>$920.00</b>.</p>
+      <p class="cta"><a href="#tool-timecard">Run your own week in Tool 1 →</a></p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 2 — Overtime rules: the federal 40-hour rule and state daily overtime</h3>
+      <p>Under the federal Fair Labor Standards Act (FLSA), most hourly (non-exempt) employees must receive overtime pay of at least <b>1.5 times their regular rate</b> for every hour worked over <b>40 in a workweek</b>. The workweek is a fixed, recurring 168-hour period chosen by the employer — it does not have to start on a Monday, and hours cannot be averaged across two weeks to avoid overtime. The "regular rate" is not always the base hourly rate: non-discretionary bonuses, shift differentials and similar payments generally have to be included when the regular rate is calculated, which raises the overtime rate above 1.5 × base pay. Some employees are exempt from federal overtime (certain salaried executive, administrative and professional roles, among others), and special rules apply in some industries.</p>
+      <p>State law can be more generous than federal law, and where it is, the state rule applies. California is the best-known example: it generally requires daily overtime at 1.5× for hours over 8 in a day (and double time over 12), as well as weekly overtime over 40, with the employee receiving whichever calculation pays more for the same hours. A few other states have their own daily or industry-specific rules. These calculators apply the weekly threshold and multiplier you enter; if your state has daily overtime, a single weekly calculation will understate what is owed, so check your state labor department's rules.</p>
+      <p class="worked"><b>Worked example:</b> $22/hour, 48 hours, threshold 40, multiplier 1.5 → regular pay 40 × $22 = $880.00; overtime rate $33.00; overtime pay 8 × $33.00 = $264.00; gross = <b>$1,144.00</b>. The overtime premium — the extra half-rate on the 8 hours — is $88.00.</p>
+      <p class="cta"><a href="#tool-overtime">Calculate overtime pay in Tool 3 →</a></p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 3 — Decimal hours and the 7-minute rounding rule</h3>
+      <p>Payroll systems multiply hours by a rate, so clock time has to become decimal hours first: minutes ÷ 60. The common conversions are worth memorising — 15 minutes = 0.25, 30 minutes = 0.50, 45 minutes = 0.75 — and the classic error is writing 7 hours 45 minutes as 7.45, which quietly underpays by 0.30 hours (18 minutes) on every such shift. Many employers also round punches before converting. The Department of Labor regulation <b>29 CFR 785.48</b> permits rounding start and stop times to the nearest 5 minutes, tenth of an hour (6 minutes) or quarter hour (15 minutes), provided the practice is neutral — it must not systematically favour the employer over time. Quarter-hour rounding is often called the "7-minute rule" because punches within 7 minutes of the quarter round back to it:</p>
+      <div class="ref-scroll"><table class="ref">
+        <thead><tr><th>Minutes past the hour</th><th>Rounds to</th><th>Example</th></tr></thead>
+        <tbody>
+          <tr><td>0–7</td><td>:00</td><td>17:07 → 17:00</td></tr>
+          <tr><td>8–22</td><td>:15</td><td>08:08 → 08:15</td></tr>
+          <tr><td>23–37</td><td>:30</td><td>12:29 → 12:30</td></tr>
+          <tr><td>38–52</td><td>:45</td><td>16:44 → 16:45</td></tr>
+          <tr><td>53–59</td><td>Next hour :00</td><td>16:56 → 17:00</td></tr>
+        </tbody>
+      </table></div>
+      <p>Rounding cuts both ways on individual shifts: an 08:08 start with a 17:07 finish is 8 hours 59 minutes actually worked (8.98 hours), but quarter-hour rounding turns it into 08:15–17:00, which pays 8.75 hours — 14 minutes less. On another day the same employee might gain minutes. What the regulation requires is that, over time, the gains and losses roughly balance.</p>
+      <p class="worked"><b>Worked example:</b> punch in 08:08 → rounds to 08:15; punch out 17:07 → rounds to 17:00; paid 8.75 hours vs 8.98 actual (8h 59m), a difference of <b>−0.23 hours (−14 minutes)</b> on this shift.</p>
+      <p class="cta"><a href="#tool-rounding">Check your punches in Tool 5 →</a> · <a href="#tool-decimal">Convert decimal hours in Tool 4 →</a></p>
+    </article>
+  </section>
+
+  <section id="reference">
+    <h2 class="sec">Minutes to decimal hours reference</h2>
+    <p class="secsub">Decimal hours = minutes ÷ 60. The quarter hours (0.25, 0.50, 0.75) are exact; other values are shown rounded to two decimals, as payroll systems usually display them.</p>
+    <div class="ref-scroll"><table class="ref">
+      <thead><tr><th>Minutes</th><th>Decimal hours</th><th>Minutes</th><th>Decimal hours</th><th>Minutes</th><th>Decimal hours</th></tr></thead>
+      <tbody>
+        <tr><td>5</td><td>0.08</td><td>25</td><td>0.42</td><td>45</td><td>0.75</td></tr>
+        <tr><td>10</td><td>0.17</td><td>30</td><td>0.50</td><td>50</td><td>0.83</td></tr>
+        <tr><td>15</td><td>0.25</td><td>35</td><td>0.58</td><td>55</td><td>0.92</td></tr>
+        <tr><td>20</td><td>0.33</td><td>40</td><td>0.67</td><td>60</td><td>1.00</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Frequently asked questions</h2>
+    <details><summary>How do I calculate hours on a time card?</summary><div class="ans">For each day, subtract the start time from the end time, then subtract any unpaid break. Convert minutes to decimal hours by dividing by 60. Example: 9:00 to 17:30 is 8.5 hours; minus a 30-minute unpaid break (0.5 hours) gives 8.00 paid hours. Add the days together for the week — five 8-hour days plus a 4-hour Saturday is 44.00 hours. Tool 1 does this for a full week.</div></details>
+    <details><summary>How is overtime pay calculated?</summary><div class="ans">Under the federal Fair Labor Standards Act (FLSA), non-exempt employees must be paid at least 1.5 times their regular rate for hours worked over 40 in a workweek. Example: at $22 an hour for 48 hours, regular pay is 40 × $22 = $880.00, the overtime rate is $33.00, overtime pay is 8 × $33.00 = $264.00, and gross pay is $1,144.00. Some states also require daily overtime, so check your state rules. Tool 3 works it out for your figures.</div></details>
+    <details><summary>How many decimal hours is 7 hours 45 minutes?</summary><div class="ans">Divide the minutes by 60: 45 ÷ 60 = 0.75, so 7 hours 45 minutes is 7.75 decimal hours. Going the other way, multiply the decimal part by 60: 0.75 × 60 = 45 minutes. Tool 4 converts in both directions.</div></details>
+    <details><summary>What is the 7-minute rounding rule for time clocks?</summary><div class="ans">The U.S. Department of Labor regulation 29 CFR 785.48 allows employers to round employee start and stop times to the nearest 5 minutes, tenth of an hour (6 minutes) or quarter hour (15 minutes), as long as the rounding is neutral over time. With quarter-hour rounding, minutes 0–7 round down to the hour, 8–22 to :15, 23–37 to :30, 38–52 to :45 and 53–59 up to the next hour. Tool 5 shows the effect on a pair of punches.</div></details>
+    <details><summary>How do overnight shifts work in these calculators?</summary><div class="ans">If the end time is the same as or earlier than the start time, the shift is treated as crossing midnight and 24 hours is added to the end. Example: 22:00 to 06:30 is an 8.50-hour span; minus a 45-minute unpaid break, paid time is 7.75 hours (7h 45m). Tools 1 and 2 both handle overnight shifts this way.</div></details>
+    <details><summary>Should meal breaks be deducted from hours worked?</summary><div class="ans">Generally, a bona fide meal period — typically 30 minutes or more where the employee is completely relieved of duty — is not paid work time under the FLSA, while short rest breaks of about 5 to 20 minutes usually are paid. State rules and company policy can differ. Enter only the unpaid break minutes in these calculators; leave paid breaks at zero.</div></details>
+    <details><summary>How does PTO accrual per hour worked work?</summary><div class="ans">Divide the annual PTO hours by the annual hours worked to get an accrual rate per hour. Example: 120 hours of PTO over 2,080 hours (40 hours × 52 weeks) is 0.0577 hours of PTO per hour worked. Over 26 pay periods that is 4.62 hours per period, and 120 hours equals 15.0 eight-hour days. Tool 6 calculates your rate.</div></details>
+    <details><summary>Are these time card figures exact payroll advice?</summary><div class="ans">No. These calculators are estimates for information only, based on the times, rates and thresholds you enter. They do not apply state daily-overtime rules, shift differentials, taxes or deductions, and they are not payroll or legal advice. For pay decisions, check your employer's policy and your state labor rules.</div></details>
+  </section>
+
+  <section id="more">
+    <h2 class="sec">More free calculators</h2>
+    <p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+    <div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
+      <a href="https://activemuse5.github.io/electrical-calculators/">Electrical Calculators</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">About this site</h2>
+    <div class="trust">
+      <div class="box"><h3>About</h3>
+        <p>Time Card &amp; Work Hours Calculators is a free set of six tools built on published rules and plain arithmetic: federal FLSA overtime of at least 1.5× the regular rate after 40 hours in a workweek; decimal hours as minutes ÷ 60; time-clock rounding to the nearest 5, 6 or 15 minutes as permitted by 29 CFR 785.48; and PTO accrual as annual PTO divided by annual hours worked. Results are estimates from your inputs for information only — not payroll or legal advice, and not a substitute for your employer's policy or your state labor rules.</p>
+        <p><strong>Who runs this site:</strong> This site is part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>, a collection of free calculators created and maintained by <strong>Janmesh Kumar</strong>, an individual based in India. Each tool shows the formula it uses, and the formulas and figures are checked against published sources before a tool is published. If you spot a number that looks wrong, corrections are welcome by email at <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>.</p>
+      </div>
+      <div class="box"><h3>Privacy</h3>
+        <p>These calculators run entirely in your browser; the numbers you type are never sent to us. This site uses Google Analytics (GA4) to understand aggregate visits, and Google AdSense code is present so ads may be shown; Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites. You can manage ad personalisation at <a href="https://adssettings.google.com">Google Ads Settings</a> and opt out of some third-party vendors at <a href="https://optout.aboutads.info">aboutads.info</a>. See the full <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
+      </div>
+      <div class="box"><h3>Terms</h3>
+        <p>Free to use for personal estimation and planning. Figures are estimates from your inputs and the rules stated on this page — they do not apply state daily-overtime rules, shift differentials, taxes or deductions, and they are not payroll, legal or employment advice. For pay decisions, check your employer's policy, your state labor rules, or a qualified professional. See the full <a href="https://activemuse5.github.io/terms/">Terms</a>.</p>
+      </div>
+      <div class="box"><h3>Affiliate Disclosure</h3>
+        <p>This site currently contains no affiliate links and earns no commission from any product or service mentioned. If that changes, this disclosure will be updated before any affiliate link appears.</p>
+      </div>
+      <div class="box"><h3>Contact</h3>
+        <p>Corrections and suggestions: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a> · <a href="https://activemuse5.github.io/contact/">Contact page</a>.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="wrap">
+    <p><strong>Time Card &amp; Work Hours Calculators</strong> — part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a> by Janmesh Kumar.</p>
+    <p><a href="https://activemuse5.github.io/about/">About</a> · <a href="https://activemuse5.github.io/privacy/">Privacy</a> · <a href="https://activemuse5.github.io/contact/">Contact</a> · <a href="https://activemuse5.github.io/terms/">Terms</a></p>
+    <p>Estimates for information only — not payroll or legal advice. Check your employer's policy and state labor rules for pay decisions.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  function $(id){return document.getElementById(id);}
+  function num(id){var v=parseFloat($(id).value);return isFinite(v)?v:NaN;}
+  function fmt(v,d){return v.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});}
+  function money(v){return "$"+fmt(v,2);}
+  function set(id,text){$(id).textContent=text;}
+  function timeToMin(s){
+    if(!s)return NaN;
+    var p=s.split(":");
+    if(p.length<2)return NaN;
+    var h=parseInt(p[0],10),m=parseInt(p[1],10);
+    if(!isFinite(h)||!isFinite(m))return NaN;
+    return h*60+m;
+  }
+  function spanMinutes(startMin,endMin){
+    var span=endMin-startMin;
+    if(span<=0)span+=24*60;
+    return span;
+  }
+  function hm(hours){
+    var totalMin=Math.round(hours*60);
+    var sign=totalMin<0?"−":"";
+    totalMin=Math.abs(totalMin);
+    return sign+Math.floor(totalMin/60)+"h "+(totalMin%60)+"m";
+  }
+  function clock(mins){
+    mins=((Math.round(mins)%1440)+1440)%1440;
+    var h=Math.floor(mins/60),m=mins%60;
+    return (h<10?"0":"")+h+":"+(m<10?"0":"")+m;
+  }
+
+  var DAYS=["mon","tue","wed","thu","fri","sat","sun"];
+  function tool1(){
+    var total=0;
+    DAYS.forEach(function(d){
+      var tin=timeToMin($("t1-"+d+"-in").value);
+      var tout=timeToMin($("t1-"+d+"-out").value);
+      var brk=num("t1-"+d+"-break");
+      var paid=0;
+      if(isFinite(tin)&&isFinite(tout)){
+        paid=spanMinutes(tin,tout)/60-(isFinite(brk)&&brk>0?brk/60:0);
+        if(paid<0)paid=0;
+      }
+      total+=paid;
+      set("t1-"+d+"-hours",fmt(paid,2));
+    });
+    var rate=num("t1-rate"),threshold=num("t1-threshold"),mult=num("t1-multiplier");
+    if(!(rate>=0&&threshold>=0&&mult>=0)){
+      set("t1-gross","—");
+      ["t1-total","t1-regular","t1-overtime","t1-otrate"].forEach(function(id){set(id,"—");});
+      return;
+    }
+    var regular=Math.min(total,threshold);
+    var overtime=Math.max(0,total-threshold);
+    var gross=regular*rate+overtime*rate*mult;
+    set("t1-gross",money(gross));
+    set("t1-total",fmt(total,2));
+    set("t1-regular",fmt(regular,2));
+    set("t1-overtime",fmt(overtime,2));
+    set("t1-otrate",money(rate*mult));
+  }
+
+  function tool2(){
+    var start=timeToMin($("t2-start").value);
+    var end=timeToMin($("t2-end").value);
+    var brk=num("t2-break");
+    if(!(isFinite(start)&&isFinite(end)&&brk>=0)){
+      $("t2-paid").textContent="—";
+      ["t2-paidhm","t2-span","t2-spanhm","t2-breakh"].forEach(function(id){set(id,"—");});
+      return;
+    }
+    var span=spanMinutes(start,end)/60;
+    var paid=Math.max(0,span-brk/60);
+    $("t2-paid").innerHTML=fmt(paid,2)+' <small>hours</small>';
+    set("t2-paidhm",hm(paid));
+    set("t2-span",fmt(span,2)+"h");
+    set("t2-spanhm",hm(span));
+    set("t2-breakh",fmt(brk/60,2)+"h");
+  }
+
+  function tool3(){
+    var rate=num("t3-rate"),hours=num("t3-hours"),threshold=num("t3-threshold"),mult=num("t3-multiplier");
+    if(!(rate>=0&&hours>=0&&threshold>=0&&mult>=0)){
+      set("t3-gross","—");
+      ["t3-regpay","t3-otrate","t3-otpay","t3-premium"].forEach(function(id){set(id,"—");});
+      return;
+    }
+    var regHrs=Math.min(hours,threshold);
+    var otHrs=Math.max(0,hours-threshold);
+    var regPay=regHrs*rate;
+    var otRate=rate*mult;
+    var otPay=otHrs*otRate;
+    set("t3-gross",money(regPay+otPay));
+    set("t3-regpay",money(regPay));
+    set("t3-otrate",money(otRate));
+    set("t3-otpay",money(otPay));
+    set("t3-premium",money(otHrs*rate*(mult-1)));
+    set("t3-regpay-k","Regular pay ("+fmt(regHrs,2)+" hrs)");
+    set("t3-otpay-k","Overtime pay ("+fmt(otHrs,2)+" hrs)");
+  }
+
+  function tool4(sourceId){
+    var decimal;
+    if(sourceId==="t4-decimal"){
+      decimal=num("t4-decimal");
+      if(!(decimal>=0)){
+        $("t4-result").textContent="—";set("t4-hm","—");set("t4-totalmin","—");
+        return;
+      }
+      var totalMin=Math.round(decimal*60);
+      $("t4-hours").value=Math.floor(totalMin/60);
+      $("t4-minutes").value=totalMin%60;
+    }else{
+      var h=num("t4-hours"),m=num("t4-minutes");
+      if(!(h>=0&&m>=0)){
+        $("t4-result").textContent="—";set("t4-hm","—");set("t4-totalmin","—");
+        return;
+      }
+      decimal=h+m/60;
+      $("t4-decimal").value=Math.round(decimal*10000)/10000;
+    }
+    $("t4-result").innerHTML=fmt(decimal,2)+' <small>hours</small>';
+    set("t4-hm",hm(decimal));
+    set("t4-totalmin",fmt(Math.round(decimal*60),0)+" min");
+  }
+
+  function tool5(){
+    var tin=timeToMin($("t5-in").value);
+    var tout=timeToMin($("t5-out").value);
+    var inc=parseFloat($("t5-increment").value);
+    if(!(isFinite(tin)&&isFinite(tout)&&inc>0)){
+      $("t5-paid").textContent="—";
+      ["t5-rin","t5-rout","t5-actual","t5-diff"].forEach(function(id){set(id,"—");});
+      return;
+    }
+    var actualMin=spanMinutes(tin,tout);
+    var rin=Math.round(tin/inc)*inc;
+    var routRaw=Math.round(tout/inc)*inc;
+    var paidMin=routRaw-rin;
+    if(paidMin<=0)paidMin+=24*60;
+    var diffMin=paidMin-actualMin;
+    $("t5-paid").innerHTML=fmt(paidMin/60,2)+' <small>hours</small>';
+    set("t5-rin",clock(rin));
+    set("t5-rout",clock(routRaw));
+    set("t5-actual",fmt(actualMin/60,2)+"h");
+    document.querySelector("#t5-actual").parentNode.querySelector(".k").textContent="Actual time ("+hm(actualMin/60)+")";
+    var sign=diffMin<0?"−":(diffMin>0?"+":"");
+    set("t5-diff",sign+fmt(Math.abs(diffMin)/60,2)+"h ("+sign+Math.abs(Math.round(diffMin))+" min)");
+  }
+
+  function tool6(){
+    var annual=num("t6-annual"),week=num("t6-week"),periods=num("t6-periods"),worked=num("t6-worked");
+    if(!(annual>=0&&week>0&&periods>0&&worked>=0)){
+      $("t6-perperiod").textContent="—";
+      ["t6-rate","t6-days","t6-earned","t6-annualhours"].forEach(function(id){set(id,"—");});
+      return;
+    }
+    var annualHours=week*52;
+    var rate=annual/annualHours;
+    var perPeriod=annual/periods;
+    $("t6-perperiod").innerHTML=fmt(perPeriod,2)+' <small>hours</small>';
+    set("t6-rate",fmt(rate,4)+"/hr");
+    set("t6-days",fmt(annual/8,1)+" days");
+    set("t6-earned",fmt(worked*rate,2)+"h");
+    set("t6-annualhours",fmt(annualHours,0));
+  }
+
+  function runAll(sourceId){
+    tool1();tool2();tool3();tool4(sourceId);tool5();tool6();
+  }
+  document.querySelectorAll("input,select").forEach(function(el){
+    el.addEventListener("input",function(){runAll(el.id);});
+    el.addEventListener("change",function(){runAll(el.id);});
+  });
+  runAll(null);
+})();
+</script>
+</body>
+</html>
