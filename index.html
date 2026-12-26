@@ -242,7 +242,7 @@
         <div class="field"><label for="t1-threshold">Overtime after (hrs/week)</label><input id="t1-threshold" type="number" inputmode="decimal" min="0" step="any" value="40"></div>
         <div class="field"><label for="t1-multiplier">Overtime multiplier (×)</label><input id="t1-multiplier" type="number" inputmode="decimal" min="0" step="any" value="1.5"></div>
       </div>
-      <div class="result"><div class="big-label">Gross pay for the week</div><div class="big" id="t1-gross">$920.00</div>
+      <div class="result" aria-live="polite"><div class="big-label">Gross pay for the week</div><div class="big" id="t1-gross">$920.00</div>
       <div class="stats four">
         <div class="stat"><div class="v" id="t1-total">44.00</div><div class="k">Total paid hours</div></div>
         <div class="stat"><div class="v" id="t1-regular">40.00</div><div class="k">Regular hours</div></div>
@@ -260,7 +260,7 @@
         <div class="field"><label for="t2-end">End time</label><input id="t2-end" type="time" value="06:30"></div>
         <div class="field full"><label for="t2-break">Unpaid break (minutes)</label><input id="t2-break" type="number" inputmode="decimal" min="0" step="any" value="45"></div>
       </div>
-      <div class="result"><div class="big-label">Paid hours</div><div class="big" id="t2-paid">7.75 <small>hours</small></div>
+      <div class="result" aria-live="polite"><div class="big-label">Paid hours</div><div class="big" id="t2-paid">7.75 <small>hours</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t2-paidhm">7h 45m</div><div class="k">Paid time (h:mm)</div></div>
         <div class="stat"><div class="v" id="t2-span">8.50h</div><div class="k">Gross span before break</div></div>
@@ -279,7 +279,7 @@
         <div class="field"><label for="t3-threshold">Overtime after (hours)</label><input id="t3-threshold" type="number" inputmode="decimal" min="0" step="any" value="40"></div>
         <div class="field"><label for="t3-multiplier">Overtime multiplier (×)</label><input id="t3-multiplier" type="number" inputmode="decimal" min="0" step="any" value="1.5"></div>
       </div>
-      <div class="result"><div class="big-label">Gross pay</div><div class="big" id="t3-gross">$1,144.00</div>
+      <div class="result" aria-live="polite"><div class="big-label">Gross pay</div><div class="big" id="t3-gross">$1,144.00</div>
       <div class="stats">
         <div class="stat"><div class="v" id="t3-regpay">$880.00</div><div class="k" id="t3-regpay-k">Regular pay (40.00 hrs)</div></div>
         <div class="stat"><div class="v" id="t3-otrate">$33.00</div><div class="k">Overtime rate</div></div>
@@ -297,7 +297,7 @@
         <div class="field"><label for="t4-minutes">Minutes</label><input id="t4-minutes" type="number" inputmode="decimal" min="0" step="any" value="45"></div>
         <div class="field full"><label for="t4-decimal">Decimal hours</label><input id="t4-decimal" type="number" inputmode="decimal" min="0" step="any" value="7.75"></div>
       </div>
-      <div class="result"><div class="big-label">Decimal hours</div><div class="big" id="t4-result">7.75 <small>hours</small></div>
+      <div class="result" aria-live="polite"><div class="big-label">Decimal hours</div><div class="big" id="t4-result">7.75 <small>hours</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t4-hm">7h 45m</div><div class="k">As hours and minutes</div></div>
         <div class="stat"><div class="v" id="t4-totalmin">465 min</div><div class="k">Total minutes</div></div>
@@ -317,7 +317,7 @@
           <option value="5">5 minutes</option>
         </select></div>
       </div>
-      <div class="result"><div class="big-label">Paid hours after rounding</div><div class="big" id="t5-paid">8.75 <small>hours</small></div>
+      <div class="result" aria-live="polite"><div class="big-label">Paid hours after rounding</div><div class="big" id="t5-paid">8.75 <small>hours</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t5-rin">08:15</div><div class="k">Rounded punch in</div></div>
         <div class="stat"><div class="v" id="t5-rout">17:00</div><div class="k">Rounded punch out</div></div>
@@ -336,7 +336,7 @@
         <div class="field"><label for="t6-periods">Pay periods per year</label><input id="t6-periods" type="number" inputmode="decimal" min="0" step="any" value="26"></div>
         <div class="field"><label for="t6-worked">Hours worked this period</label><input id="t6-worked" type="number" inputmode="decimal" min="0" step="any" value="80"></div>
       </div>
-      <div class="result"><div class="big-label">PTO earned per pay period</div><div class="big" id="t6-perperiod">4.62 <small>hours</small></div>
+      <div class="result" aria-live="polite"><div class="big-label">PTO earned per pay period</div><div class="big" id="t6-perperiod">4.62 <small>hours</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t6-rate">0.0577/hr</div><div class="k">Accrual rate per hour worked</div></div>
         <div class="stat"><div class="v" id="t6-days">15.0 days</div><div class="k">Annual PTO in 8-hour days</div></div>
@@ -437,7 +437,7 @@
     <div class="trust">
       <div class="box"><h3>About</h3>
         <p>Time Card &amp; Work Hours Calculators is a free set of six tools built on published rules and plain arithmetic: federal FLSA overtime of at least 1.5× the regular rate after 40 hours in a workweek; decimal hours as minutes ÷ 60; time-clock rounding to the nearest 5, 6 or 15 minutes as permitted by 29 CFR 785.48; and PTO accrual as annual PTO divided by annual hours worked. Results are estimates from your inputs for information only — not payroll or legal advice, and not a substitute for your employer's policy or your state labor rules.</p>
-        <p><strong>Who runs this site:</strong> These time-card and work-hours tools are written and maintained by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Because a payslip mixes clock times, decimal conversion and overtime rules, each calculator on this page states the rule behind it — the 40-hour FLSA workweek, minutes ÷ 60, the 29 CFR 785.48 rounding options — so you can re-derive any figure from your own punches, and the rules are checked against published sources before a tool goes live. If a worked example does not match your stub, send the numbers to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> and it will be checked. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>. <strong>Last updated: 17 December 2026.</strong></p>
+        <p><strong>Who runs this site:</strong> These time-card and work-hours tools are written and maintained by <strong>Janmesh Kumar</strong>, an individual based in India, as part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>. Because a payslip mixes clock times, decimal conversion and overtime rules, each calculator on this page states the rule behind it — the 40-hour FLSA workweek, minutes ÷ 60, the 29 CFR 785.48 rounding options — so you can re-derive any figure from your own punches, and the rules are checked against published sources before a tool goes live. If a worked example does not match your stub, send the numbers to <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> and it will be checked. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>. <strong>Last updated: 26 December 2026.</strong></p>
       </div>
       <div class="box"><h3>Privacy</h3>
         <p>Your punches stay on your own device: start and finish times, hourly rates and PTO figures are calculated in your browser and never sent to us, and no account is needed. Separately, this site uses Google Analytics (GA4) to understand aggregate visits, and Google AdSense code is present so ads may be shown; Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites — see <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>. You can manage ad personalisation at <a href="https://adssettings.google.com">Google Ads Settings</a> and opt out of some third-party vendors at <a href="https://optout.aboutads.info">aboutads.info</a>. Full details: <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
